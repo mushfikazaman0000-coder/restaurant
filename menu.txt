@@ -1,0 +1,6 @@
+Restaurant menu
+
+===============
+Burger : 200
+Fries  : 150
+Pasta  : 500
